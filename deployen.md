@@ -12,4 +12,4 @@
 * Maak een database aan, en run daarin het script `sql/database.sql`.
 * Zorg ervoor dat de server een folder heeft om de pdf-bijlagen te bewaren.
 * Pas de file `configuration.example.php` aan, en hernoem ze als `configuration.php`. De comments in de file zijn hopelijk duidelijk genoeg, zodat je weet wat je moet doen. Pas zeker `$AUTHORIZATION_KEY` aan!
-* Klaar :-)
+* Klaar :+1: 
