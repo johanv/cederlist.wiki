@@ -4,7 +4,7 @@ Ik maakte dit project om wat te leren programmeren in object georiënteerde PHP.
 
 Maar als je graag een open-source-oplossing onder PHP wilt, waar je zelf heel hard aan kunt prutsen, of als je mijn code eens wil bekijken, en mij op mijn fouten wilt wijzen, dan is Cederlist misschien wel iets voor jou.
 
-Een nieuwsbrief in dit concept, is eigenlijk een kort mailtje dat altijd een PDF-bijlage bevat. De bijlagen blijven publiek toegankelijk via een overzichtspagina. Dat is op zich een raar gegeven, maar dit was expliciet zo gevraagd voor een niet-nader-genoemde organisatie (nee, niet de Chiro :smile:) die dit project gaat gebruiken. Op termijn kan dit nog configureerbaar gemaakt worden.
+Een nieuwsbrief in dit concept, is eigenlijk een kort mailtje dat altijd een PDF-bijlage bevat. De bijlagen blijven publiek toegankelijk via een overzichtspagina. Dat is een beetje atypisch, maar dit was expliciet zo gevraagd door de niet-nader-genoemde organisatie (nee, niet de Chiro :smile:) die dit project gaat gebruiken. Op termijn kan dit nog configureerbaar gemaakt worden.
 
 * [[Hoe deployen?|deployen]]
 * [[Rariteiten|rariteiten]]
