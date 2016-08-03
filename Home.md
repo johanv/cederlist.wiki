@@ -10,3 +10,5 @@ Een nieuwsbrief in dit concept, is eigenlijk een kort mailtje dat altijd een PDF
 * [[Rariteiten|rariteiten]]
 * [[Wegwijs in de code|code]]
 * [[Mogelijke verbeteringen|toekomst]]
+
+Feedback wordt zeker geapprecieerd. Je mag issues filen, maar ik heb nog zo veel andere interessante projecten dat sommige zaken waarschijnlijk zullen blijven liggen. Pull requests mogen altijd.
