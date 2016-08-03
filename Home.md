@@ -6,6 +6,8 @@ Maar als je graag een open-source-oplossing onder PHP wilt, waar je zelf heel ha
 
 Een nieuwsbrief in dit concept, is eigenlijk een kort mailtje dat altijd een PDF-bijlage bevat. De bijlagen blijven publiek toegankelijk via een overzichtspagina. Dat is een beetje atypisch, maar dit was expliciet zo gevraagd door de niet-nader-genoemde organisatie (nee, niet de Chiro :smile:) die dit project misschien gaat gebruiken. Op termijn kan dit nog configureerbaar gemaakt worden.
 
+Authenticatie is erg basic. Om een nieuwsbrief te versturen, heb je een wachtwoord nodig, dat gedefinieerd staat in de configuratiefile. Je moet dat telkens opnieuw ingeven, de toepassing onthoudt niet dat je aangemeld bent. Dat is een van de vele dingen die verbeterd kunnen worden.
+
 * [[Hoe deployen?|deployen]]
 * [[Rariteiten|rariteiten]]
 * [[Wegwijs in de code|code]]
