@@ -10,6 +10,6 @@ Ik include te pas en te onpas `configuration.php`, als ik settings nodig heb. Da
 
 Er zijn veel files met dezelfde naam. Dat had ik misschien beter niet gedaan. Nu is het soms lastig om de juiste file te vinden als je er X aantal open hebt staan in je IDE.
 
-Ik gebruik wel namespaces, maar geen 'using', waardoor de code wat overladen is. Dat zou ik eigenlijk eens moeten opkuisen.
+Ik gebruik wel namespaces, maar geen `using`, waardoor de code wat overladen is. Dat zou ik eigenlijk eens moeten opkuisen.
 
-Ik gebruik geen bestaande libraries. In eerste instantie wou ik zelf zo veel mogelijk uitproberen. Maar een library'tje om mails te sturen zou bijvoorbeeld al niet slecht zijn. En misschien moet ik ooit eens een echt framework voor MVC gebruiken.
+Ik gebruik geen bestaande libraries. In eerste instantie wou ik zelf zo veel mogelijk uitproberen. Maar een library'tje om mails te sturen zou bijvoorbeeld al niet slecht zijn. Of een templating engine voor de views. En misschien moet ik ooit eens een echt framework voor MVC gebruiken.
