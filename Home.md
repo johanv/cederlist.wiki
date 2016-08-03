@@ -9,3 +9,4 @@ Een nieuwsbrief in dit concept, is eigenlijk een kort mailtje dat altijd een PDF
 * [[Hoe deployen?|deployen]]
 * [[Rariteiten|rariteiten]]
 * [[Wegwijs in de code|code]]
+* [[Mogelijke verbeteringen|toekomst]]
